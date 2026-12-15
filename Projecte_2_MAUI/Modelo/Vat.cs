@@ -9,10 +9,19 @@ namespace Projecte_2_MAUI.Modelo
         VatTipus tipus;
         double valor;
 
-        public Vat(VatTipus tipo, double valor)
+        public Vat(VatTipus tipo)
         {
             this.tipus = tipo;
-            this.valor = valor;
+            this.valor = tipo switch
+            {
+                VatTipus.General => 0.21,
+                VatTipus.Reduced => 0.10,
+                VatTipus.SuperReduced => 0.04,
+
+
+            };
+
+
         }
 
         public VatTipus Tipus { get => tipus; set => tipus = value; }
