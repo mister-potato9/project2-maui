@@ -14,11 +14,16 @@
             count++;
 
             if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
+                CounterBtn.Text = $"He sacrificado {count} vez al dios Mapachil";
             else
-                CounterBtn.Text = $"Clicked {count} times";
+                CounterBtn.Text = $"He sacrificado {count} veces al dios Mapachil";
 
             SemanticScreenReader.Announce(CounterBtn.Text);
+        }
+
+        private void btDesplazamiento_Clicked(object sender, EventArgs e)
+        {
+
         }
     }
 }
