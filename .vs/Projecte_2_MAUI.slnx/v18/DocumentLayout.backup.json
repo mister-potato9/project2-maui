@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\vat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\vat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\vattipus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\vattipus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\detallllibre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\detallllibre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\detallmanufactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\detallmanufactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\detallcurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\detallcurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\productetipus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,28 +43,12 @@
       "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\detalls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\detallmanufactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\detallmanufactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\detallllibre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\detallllibre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\modelo\\detallcurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\modelo\\detallcurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\projecte_2_maui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\projecte_2_maui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|solutionrelative:projecte_2_maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3B6648DD-48B1-70D7-4204-927DBAD708FE}|Projecte_2_MAUI\\Projecte_2_MAUI.csproj|c:\\users\\djuez\\downloads\\di_trabajos\\repos\\projecto 2\\project2-maui\\projecte_2_maui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -66,8 +70,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\.gitignore",
+              "RelativeDocumentMoniker": "Projecte_2_MAUI\\.gitignore",
+              "ToolTip": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\.gitignore",
+              "RelativeToolTip": "Projecte_2_MAUI\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-15T16:04:43.661Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
@@ -80,14 +98,15 @@
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\DetallManufactura.cs",
               "ToolTip": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\DetallManufactura.cs",
               "RelativeToolTip": "Projecte_2_MAUI\\Modelo\\DetallManufactura.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBgAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAxwBgAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T14:48:40.861Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "DetallLlibre.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\DetallLlibre.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\DetallLlibre.cs",
@@ -96,11 +115,12 @@
               "ViewState": "AgIAAAQAAAAAAAAAAADgvw4AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T14:47:01.137Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "DetallCurs.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\DetallCurs.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\DetallCurs.cs",
@@ -109,11 +129,12 @@
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T14:45:44.205Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Detalls.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\Detalls.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\Detalls.cs",
@@ -126,13 +147,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Vat.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\Vat.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\Vat.cs",
               "ToolTip": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\Vat.cs",
               "RelativeToolTip": "Projecte_2_MAUI\\Modelo\\Vat.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAADgvxEAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T14:42:02.153Z",
               "EditorCaption": "",
@@ -140,7 +161,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "VatTipus.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\VatTipus.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\VatTipus.cs",
@@ -149,11 +170,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T14:37:04.087Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "ProducteTipus.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\ProducteTipus.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\ProducteTipus.cs",
@@ -166,7 +188,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Producte.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Modelo\\Producte.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Modelo\\Producte.cs",
@@ -179,7 +201,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Projecte_2_MAUI.csproj",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\Projecte_2_MAUI.csproj",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\Projecte_2_MAUI.csproj",
@@ -192,7 +214,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\App.xaml.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\App.xaml.cs",
@@ -205,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "AppShell.xaml",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\AppShell.xaml",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\AppShell.xaml",
@@ -218,7 +240,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "AppShell.xaml.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\AppShell.xaml.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\AppShell.xaml.cs",
@@ -231,7 +253,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\MainPage.xaml",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\MainPage.xaml",
@@ -244,7 +266,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\djuez\\Downloads\\DI_trabajos\\Repos\\Projecto 2\\project2-maui\\Projecte_2_MAUI\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "Projecte_2_MAUI\\MainPage.xaml.cs",
@@ -253,6 +275,7 @@
               "ViewState": "AgIAAA4AAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T18:00:02.777Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
