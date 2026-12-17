@@ -16,11 +16,11 @@ namespace Projecte_2_MAUI.Utils
 
         public static async Task<List<Producte>> GetProductes ()
         {
-            List<Producte> productes;
+           
 
             HttpResponseMessage response = await sharedClient.GetAsync("products");
 
-            return productes = await response.Content.ReadFromJsonAsync<List<Producte>>() ?? [];
+            return  await response.Content.ReadFromJsonAsync<List<Producte>>() ?? [];
         }
     }
 
