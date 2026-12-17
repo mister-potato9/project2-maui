@@ -7,6 +7,8 @@ namespace Projecte_2_MAUI
         public App()
         {
             InitializeComponent();
+            Application.Current.UserAppTheme = AppTheme.Light;
+            Preferences.Default.Set("ApiUrl", "https://project2.cupcakehy.com/api");
         }
 
         protected override Window CreateWindow(IActivationState? activationState)

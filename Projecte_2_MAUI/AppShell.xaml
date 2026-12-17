@@ -4,11 +4,40 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:Projecte_2_MAUI"
-    Title="Projecte_2_MAUI">
+    xmlns:Pagines="clr-namespace:Projecte_2_MAUI.Pagines"
+    Title="Projecte_2_MAUI"
+    FlowDirection="RightToLeft">
+    <Shell.TitleView>
+        <HorizontalStackLayout FlowDirection="LeftToRight" >
+            <Image Source="anfora_simbolo.jpg" HeightRequest="30" WidthRequest="20" Background="Transparent"
+                   HorizontalOptions="Start" VerticalOptions="Center" Margin="20,0,0,0" ></Image>
+            <Label FontFamily="Times New Roman" Text="Obrador Gavarres" x:Name="lbTitulApp" 
+                   FontSize="15" Padding="10" HorizontalOptions="Start" VerticalOptions="Center"></Label>
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+        </HorizontalStackLayout>
+    </Shell.TitleView>
 
+    <FlyoutItem FlyoutDisplayOptions="AsMultipleItems">
+        <Tab Title="Qui som">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
+        </Tab>
+        <Tab Title="Catàleg">
+            <ShellContent ContentTemplate="{DataTemplate Pagines:Cataleg}">
+                <ContentPage Title="Catàleg" />
+                
+            </ShellContent>
+        </Tab>
+        <Tab Title="Compra">
+            <ShellContent>
+                <ContentPage Title="Compra" />
+            </ShellContent>
+        </Tab>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Cistella" Icon="mapache.jpg">
+        <ShellContent>
+            <ContentPage Title="Cistella" />
+        </ShellContent>
+    </FlyoutItem>
+    
 </Shell>
