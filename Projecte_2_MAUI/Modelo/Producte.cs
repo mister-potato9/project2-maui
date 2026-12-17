@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Text.Json;
 
 namespace Projecte_2_MAUI.Modelo
 {
@@ -18,9 +19,9 @@ namespace Projecte_2_MAUI.Modelo
 
         Vat vat;
 
-        Detalls detalls;
+        JsonElement detalls;
 
-        protected Producte(int id, string nom, string descripcio, double preu, double sumaIVA, double totalIVA, ProducteTipus tipus, Vat vat, Detalls detalls)
+        protected Producte(int id, string nom, string descripcio, double preu, double sumaIVA, double totalIVA, ProducteTipus tipus, Vat vat, JsonElement detalls)
         {
             this.Id = id;
             this.Nom = nom;
@@ -41,6 +42,6 @@ namespace Projecte_2_MAUI.Modelo
         public double TotalIVA { get => totalIVA; set => totalIVA = value; }
         public ProducteTipus Tipus { get => tipus; set => tipus = value; }
         public Vat VAT { get => VAT; set => VAT = value; }
-        public Detalls Detalls { get => detalls; set => detalls = value; }
+        public JsonElement Detalls { get => detalls; set => detalls = value; }
     }
 }

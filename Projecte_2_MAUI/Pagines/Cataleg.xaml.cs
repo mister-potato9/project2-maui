@@ -7,6 +7,21 @@ public partial class Cataleg : ContentPage
 	public Cataleg()
 	{
 		InitializeComponent();
-		cosas.ItemsSource = ApiClient.GetProductes().Result;
+		
+    }
+
+    protected override async void OnAppearing()
+    {
+        base.OnAppearing();
+        try
+        {
+
+
+            cosas.ItemsSource = await ApiClient.GetProductes();
+        }
+        catch (Exception ex)
+        {
+            await DisplayAlert("Error", $"No s'han pogut carregar els productes: {ex.Message}", "OK");
+        }
     }
 }
